@@ -1,0 +1,5 @@
+name: "prompt_master"
+title: "Prompt Master"
+description: "Write, fix, or adapt one high-quality, copy-ready prompt for Muse or another named AI tool, only when the user explicitly invokes this skill by name, such as 调用 prompt_master or 用提示词 skill."
+category: "Work and knowledge"
+include_in_prompt: false
