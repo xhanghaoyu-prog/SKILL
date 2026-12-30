@@ -1,0 +1,5 @@
+name: "video_reverse_prompt"
+title: "Video Reverse Prompt"
+description: "Reverse-engineer a reference video into copy-ready generation prompts: shot breakdown, keyframes, camera and audio analysis, T2V/I2V prompts and recreation plans. Use when the user asks to extract or reverse a prompt from a video （视频反推提示词 / 从视频提取提示词 / 复刻视频）, analyze how a video was made, or make a code-generated animation."
+category: "Media and creativity"
+include_in_prompt: true
