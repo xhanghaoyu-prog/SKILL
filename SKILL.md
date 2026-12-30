@@ -4,7 +4,7 @@ Adapted for Muse from nidhinjs/prompt-master v1.8.2 under the MIT License. The o
 
 ## Decide whether to use this skill
 
-- Use this skill only when the user explicitly invokes it by name, such as 调用 prompt_master, 用提示词 skill, or 用 Prompt Master 写. A plain request to write or improve a prompt, without naming this skill, does not activate it. Handle that request normally.
+- Use this skill automatically whenever the user explicitly asks to write, fix, improve, shorten, or adapt a prompt, including requests such as 写提示词, 优化提示词, 改提示词, or 帮我把需求写成提示词. The user does not need to name this skill.
 
 - Execute the task directly when the user gives Muse work to do now and does not ask for a prompt. Never turn an ordinary task into a prompt-writing exercise.
 
